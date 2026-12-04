@@ -34,19 +34,17 @@ En conjunto, el proyecto aplica buenas prácticas de desarrollo backend utilizan
 
 1. Clonar el repositorio:
    ```bash
-   git clone https://github.com/santiejada/TP-APIsREST-Productos.git
-2. Abrir el proyecto en IntelliJ IDEA o cualquier IDE compatible con Spring Boot.  
-
-3. Compilar y ejecutar la clase principal:  
-ProductosApiApplication
-
-5. Abrir en el navegador:    
-- Swagger UI: http://localhost:8080/swagger-ui.html  
-- API Docs: http://localhost:8080/v3/api-docs  
-- Consola H2: http://localhost:8080/h2-console    
-JDBC URL: jdbc:h2:mem:productosdb   
-Usuario: sa    
-Contraseña: (vacía)  
+   git clone https://github.com/JoseAndres-Sandoval/-APIs-REST-Spring-Boot.git
+   cd -APIs-REST-Spring-Boot
+   ```
+2. Ejecutar la aplicación (o correr la clase `ProductosApiApplication` desde IntelliJ IDEA):
+   ```bash
+   ./mvnw spring-boot:run
+   ```
+3. Abrir en el navegador:
+   - **Swagger UI:** http://localhost:8080/swagger-ui.html
+   - **API Docs:** http://localhost:8080/v3/api-docs
+   - **Consola H2:** http://localhost:8080/h2-console (JDBC URL: `jdbc:h2:mem:productosdb` · usuario: `sa` · contraseña: vacía)
 
 ---
 
@@ -97,14 +95,3 @@ Password → (vacía)
 
 ---
 
-## Conclusiones personales
-
-Durante el desarrollo del trabajo aprendí a:
-Implementar una API REST con Spring Boot utilizando buenas prácticas.  
-Manejar validaciones y respuestas HTTP adecuadas (200, 201, 400, 404, 204).  
-Documentar el proyecto con Swagger/OpenAPI para facilitar las pruebas.  
-Comprender cómo funciona la persistencia en memoria con H2.  
-Organizar un proyecto con control de versiones usando Git y GitHub.  
-
-## Nombre y legajo 
-## Matias Altamirano - 49928
